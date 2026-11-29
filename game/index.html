@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<meta name="description" content="Ember Clash: Kestrel vs Bramble, a two-player fighting game on one keyboard. Best of three rounds, 60 seconds on the clock.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff7a2e' d='M16 2c2 6-4 9-4 15 0 3 2 5 4 5s4-2 4-5c3 2 5 5 5 8a9 9 0 1 1-18 0C7 14 12 10 16 2z'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #120a1e;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+    background: #120a1e;
+    image-rendering: auto;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Ember Clash, a two-player fighting game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
